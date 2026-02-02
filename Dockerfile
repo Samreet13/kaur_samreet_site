@@ -1,7 +1,7 @@
 FROM node:20-alpine
 
 # Workdir required by assignment
-WORKDIR /lastName_firstName_site
+WORKDIR /kaur_samreet_site
 
 # Install dependencies first (better caching)
 COPY package*.json ./
